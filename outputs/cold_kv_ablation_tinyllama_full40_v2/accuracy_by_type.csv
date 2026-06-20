@@ -1,0 +1,7 @@
+type,setting,n_total,correct,accuracy
+local,full_kv,10,10,1.0
+local,hot_only,10,8,0.8
+local,recent_only,10,9,0.9
+long_range,full_kv,20,19,0.95
+long_range,hot_only,20,0,0.0
+long_range,recent_only,20,0,0.0

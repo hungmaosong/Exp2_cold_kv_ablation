@@ -1,0 +1,7 @@
+setting,type,answer_in_setting_context,num_total,num_correct,accuracy
+full_kv,local,True,10,10,1.0
+full_kv,long_range,True,30,23,0.7666666666666667
+hot_only,local,True,10,9,0.9
+hot_only,long_range,False,30,6,0.2
+recent_only,local,True,10,9,0.9
+recent_only,long_range,False,30,6,0.2

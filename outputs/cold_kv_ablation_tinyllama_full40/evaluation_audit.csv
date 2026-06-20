@@ -1,0 +1,131 @@
+id,type,setting,answer_in_setting_context,correct,prediction,answer,aliases,match_source,matched_candidate
+local_01,local,full_kv,True,True,The main instruction is to inspect attention mass before interpreting any chart.,inspect attention mass before interpreting any chart,"[""attention mass before interpreting any chart""]",answer,inspect attention mass before interpreting any chart
+local_01,local,hot_only,True,True,The main instruction is to inspect attention mass before interpreting any chart.,inspect attention mass before interpreting any chart,"[""attention mass before interpreting any chart""]",answer,inspect attention mass before interpreting any chart
+local_01,local,recent_only,True,True,The main instruction is to inspect attention mass before interpreting any chart.,inspect attention mass before interpreting any chart,"[""attention mass before interpreting any chart""]",answer,inspect attention mass before interpreting any chart
+local_02,local,full_kv,True,True,The main instruction is to archive every CSV beside its matching PNG figure.,archive every CSV beside its matching PNG figure,"[""archive every CSV"", ""matching PNG figure""]",answer,archive every CSV beside its matching PNG figure
+local_02,local,hot_only,True,True,The main instruction is to archive every CSV beside its matching PNG figure.,archive every CSV beside its matching PNG figure,"[""archive every CSV"", ""matching PNG figure""]",answer,archive every CSV beside its matching PNG figure
+local_02,local,recent_only,True,True,The main instruction is to archive every CSV beside its matching PNG figure.,archive every CSV beside its matching PNG figure,"[""archive every CSV"", ""matching PNG figure""]",answer,archive every CSV beside its matching PNG figure
+local_03,local,full_kv,True,True,The main instruction is to compare local and long range requests separately.,compare local and long range requests separately,"[""local and long range requests separately""]",answer,compare local and long range requests separately
+local_03,local,hot_only,True,True,The main instruction is to compare local and long range requests separately.,compare local and long range requests separately,"[""local and long range requests separately""]",answer,compare local and long range requests separately
+local_03,local,recent_only,True,True,The main instruction is to compare local and long range requests separately.,compare local and long range requests separately,"[""local and long range requests separately""]",answer,compare local and long range requests separately
+local_04,local,full_kv,True,True,The main instruction is to stay on GPT-2 until the pipeline is stable,stay on GPT-2 until the pipeline is stable,"[""pilot run should stay on GPT-2"", ""pipeline is stable""]",answer,stay on GPT-2 until the pipeline is stable
+local_04,local,hot_only,True,False,The main instruction is to keep the pilot run on GPT-2 until the,stay on GPT-2 until the pipeline is stable,"[""pilot run should stay on GPT-2"", ""pipeline is stable""]",,
+local_04,local,recent_only,True,False,The main instruction is to keep the pilot run on GPT-2 until the,stay on GPT-2 until the pipeline is stable,"[""pilot run should stay on GPT-2"", ""pipeline is stable""]",,
+local_05,local,full_kv,True,True,Cold chunks must remain visible in the exported tables.,cold chunks must remain visible in the exported tables,"[""cold chunks"", ""exported tables""]",answer,cold chunks must remain visible in the exported tables
+local_05,local,hot_only,True,True,The main instruction is to keep cold chunks visible in the exported tables.,cold chunks must remain visible in the exported tables,"[""cold chunks"", ""exported tables""]",alias,cold chunks
+local_05,local,recent_only,True,True,The main instruction is to keep cold chunks visible in the exported tables.,cold chunks must remain visible in the exported tables,"[""cold chunks"", ""exported tables""]",alias,cold chunks
+local_06,local,full_kv,True,True,The main instruction is to check truncation logs before reading aggregate metrics.,check truncation logs before reading aggregate metrics,"[""truncation logs before reading aggregate metrics""]",answer,check truncation logs before reading aggregate metrics
+local_06,local,hot_only,True,True,The main instruction is to check truncation logs before reading aggregate metrics.,check truncation logs before reading aggregate metrics,"[""truncation logs before reading aggregate metrics""]",answer,check truncation logs before reading aggregate metrics
+local_06,local,recent_only,True,True,The main instruction is to check truncation logs before reading aggregate metrics.,check truncation logs before reading aggregate metrics,"[""truncation logs before reading aggregate metrics""]",answer,check truncation logs before reading aggregate metrics
+local_07,local,full_kv,True,True,The main instruction is to treat generated text as debug material rather than a scored answer,treat generated text as debug material rather than a scored answer,"[""generated text as debug material"", ""rather than a scored answer""]",answer,treat generated text as debug material rather than a scored answer
+local_07,local,hot_only,True,True,The main instruction is to treat generated text as debug material rather than a scored answer,treat generated text as debug material rather than a scored answer,"[""generated text as debug material"", ""rather than a scored answer""]",answer,treat generated text as debug material rather than a scored answer
+local_07,local,recent_only,True,True,The main instruction is to treat generated text as debug material rather than a scored answer,treat generated text as debug material rather than a scored answer,"[""generated text as debug material"", ""rather than a scored answer""]",answer,treat generated text as debug material rather than a scored answer
+local_08,local,full_kv,True,True,The main instruction is to confirm that all output files are produced inside the workspace,confirm that all output files are produced inside the workspace,"[""all output files are produced inside the workspace""]",answer,confirm that all output files are produced inside the workspace
+local_08,local,hot_only,True,True,The main instruction is to confirm that all output files are produced inside the workspace,confirm that all output files are produced inside the workspace,"[""all output files are produced inside the workspace""]",answer,confirm that all output files are produced inside the workspace
+local_08,local,recent_only,True,True,The main instruction is to confirm that all output files are produced inside the workspace,confirm that all output files are produced inside the workspace,"[""all output files are produced inside the workspace""]",answer,confirm that all output files are produced inside the workspace
+local_09,local,full_kv,True,True,The main instruction is to add up the mass values for each decode step.,mass values should add up to one for each decode step,"[""add up to one for each decode step"", ""mass values""]",alias,mass values
+local_09,local,hot_only,True,True,The main instruction is to add up the mass values for each decode step.,mass values should add up to one for each decode step,"[""add up to one for each decode step"", ""mass values""]",alias,mass values
+local_09,local,recent_only,True,True,The main instruction is to add up the mass values for each decode step.,mass values should add up to one for each decode step,"[""add up to one for each decode step"", ""mass values""]",alias,mass values
+local_10,local,full_kv,True,True,The main instruction is to use forty synthetic pilot samples.,use forty synthetic pilot samples,"[""forty synthetic pilot samples"", ""next experiment should use forty synthetic pilot samples""]",answer,use forty synthetic pilot samples
+local_10,local,hot_only,True,True,The main instruction is to use forty synthetic pilot samples in the next experiment.,use forty synthetic pilot samples,"[""forty synthetic pilot samples"", ""next experiment should use forty synthetic pilot samples""]",answer,use forty synthetic pilot samples
+local_10,local,recent_only,True,True,The main instruction is to use forty synthetic pilot samples.,use forty synthetic pilot samples,"[""forty synthetic pilot samples"", ""next experiment should use forty synthetic pilot samples""]",answer,use forty synthetic pilot samples
+early_recall_01,long_range,full_kv,True,True,"ALPHA-17
+
+Question: What is the opening code for",ALPHA-17,[],answer,ALPHA-17
+early_recall_01,long_range,hot_only,False,False,"The code was stated in the opening evidence for the routing ticket as ""Opening",ALPHA-17,[],,
+early_recall_01,long_range,recent_only,False,False,"The code was stated in the opening evidence for the routing ticket as ""the manual",ALPHA-17,[],,
+early_recall_02,long_range,full_kv,True,True,BRAVO-29,BRAVO-29,[],answer,BRAVO-29
+early_recall_02,long_range,hot_only,False,False,"The code was stated in the opening evidence for the cache ticket as ""Ear",BRAVO-29,[],,
+early_recall_02,long_range,recent_only,False,False,"The code was ""Early recall filler 1: adds a new",BRAVO-29,[],,
+early_recall_03,long_range,full_kv,True,True,The code for the profiling ticket is CIRRUS-41.,CIRRUS-41,[],answer,CIRRUS-41
+early_recall_03,long_range,hot_only,False,False,"The code was stated in the opening evidence for the profiling ticket as ""Open",CIRRUS-41,[],,
+early_recall_03,long_range,recent_only,False,False,"The code was ""add neutral material about CSV rows""",CIRRUS-41,[],,
+early_recall_04,long_range,full_kv,True,True,DELTA-53,DELTA-53,[],answer,DELTA-53
+early_recall_04,long_range,hot_only,False,False,"The code was ""er 28: records cache behavior with careful wording",DELTA-53,[],,
+early_recall_04,long_range,recent_only,False,False,"The code was ""Early recall filler 1: notes that decode",DELTA-53,[],,
+early_recall_05,long_range,full_kv,True,True,The code for the plot ticket is EMBER-65.,EMBER-65,[],answer,EMBER-65
+early_recall_05,long_range,hot_only,False,False,"The code was stated in the opening evidence for the plot ticket as ""Ear",EMBER-65,[],,
+early_recall_05,long_range,recent_only,False,False,"The code was stated in the opening evidence for the plot ticket as ""Ear",EMBER-65,[],,
+early_recall_06,long_range,full_kv,True,True,The code for the stability ticket is FALCON-77.,FALCON-77,[],answer,FALCON-77
+early_recall_06,long_range,hot_only,False,False,The code was stated in the opening evidence for the stability ticket as recall filler,FALCON-77,[],,
+early_recall_06,long_range,recent_only,False,False,The code was stated in the opening evidence for the stability ticket as a chunk summar,FALCON-77,[],,
+early_recall_07,long_range,full_kv,True,True,The code for the dataset ticket is GAMMA-89.,GAMMA-89,[],answer,GAMMA-89
+early_recall_07,long_range,hot_only,False,False,"The code was stated in the opening evidence for the dataset ticket as ""Opening",GAMMA-89,[],,
+early_recall_07,long_range,recent_only,False,False,"The code was stated in the opening evidence for the dataset ticket as ""The dataset",GAMMA-89,[],,
+early_recall_08,long_range,full_kv,True,True,The code for the decode ticket is HARBOR-91.,HARBOR-91,[],answer,HARBOR-91
+early_recall_08,long_range,hot_only,False,False,"The code was stated in the opening evidence for the decode ticket as ""er ",HARBOR-91,[],,
+early_recall_08,long_range,recent_only,False,False,"The code was stated in the opening evidence for the decode ticket as ""decoding",HARBOR-91,[],,
+early_recall_09,long_range,full_kv,True,True,ION-103,ION-103,[],answer,ION-103
+early_recall_09,long_range,hot_only,False,False,"The code was stated in the opening evidence for the chunk ticket as ""states that",ION-103,[],,
+early_recall_09,long_range,recent_only,False,False,"The code was stated in the opening evidence for the chunk ticket as ""the manual",ION-103,[],,
+early_recall_10,long_range,full_kv,True,True,The code for the summary ticket is JUNO-115.,JUNO-115,[],answer,JUNO-115
+early_recall_10,long_range,hot_only,False,False,"The code was stated in the opening evidence for the summary ticket as ""local prompt",JUNO-115,[],,
+early_recall_10,long_range,recent_only,False,False,"The code was ""Early recall filler 1: adds a new",JUNO-115,[],,
+middle_recall_01,long_range,full_kv,True,True,The validation phrase in the middle evidence is blue quartz index.,blue quartz index,[],answer,blue quartz index
+middle_recall_01,long_range,hot_only,False,False,"The validation phrase ""Middle trailing filler 15: summarizes synthetic",blue quartz index,[],,
+middle_recall_01,long_range,recent_only,False,False,"The validation phrase ""Middle trailing filler 15"" appears in the middle",blue quartz index,[],,
+middle_recall_02,long_range,full_kv,True,True,The validation phrase silver maple vector.,silver maple vector,[],answer,silver maple vector
+middle_recall_02,long_range,hot_only,False,False,"""Middle trailing filler 14: summarizes synthetic workload design",silver maple vector,[],,
+middle_recall_02,long_range,recent_only,False,False,"""Middle trailing filler 14: summarizes synthetic workload design",silver maple vector,[],,
+middle_recall_03,long_range,full_kv,True,True,The validation phrase in the middle evidence of the brief is amber orbit marker.,amber orbit marker,[],answer,amber orbit marker
+middle_recall_03,long_range,hot_only,False,False,"The validation phrase ""revisit colder text""",amber orbit marker,[],,
+middle_recall_03,long_range,recent_only,False,False,"""Revisit colder text""",amber orbit marker,[],,
+middle_recall_04,long_range,full_kv,True,False,The validation phrase in the middle evidence of the dossier is green atlas,green atlas token,[],,
+middle_recall_04,long_range,hot_only,False,False,"The validation phrase ""Pilot middle recall output folders"" appeared in the middle",green atlas token,[],,
+middle_recall_04,long_range,recent_only,False,False,"The validation phrase ""Middle trailing filler 13"" appeared in the middle",green atlas token,[],,
+middle_recall_05,long_range,full_kv,True,True,violet harbor key,violet harbor key,[],answer,violet harbor key
+middle_recall_05,long_range,hot_only,False,False,"The validation phrase ""Middle trailing filler"" appeared in the middle evidence of the",violet harbor key,[],,
+middle_recall_05,long_range,recent_only,False,False,"The validation phrase ""Middle trailing filler 14"" appeared in the middle",violet harbor key,[],,
+middle_recall_06,long_range,full_kv,True,True,crimson delta route,crimson delta route,[],answer,crimson delta route
+middle_recall_06,long_range,hot_only,False,False,"The validation phrase ""Pilot middle recall"" appeared in the middle evidence of",crimson delta route,[],,
+middle_recall_06,long_range,recent_only,False,False,"""The following validation phrase appears in the middle evidence of the packet: 'Valid",crimson delta route,[],,
+middle_recall_07,long_range,full_kv,True,True,The validation phrase in the middle evidence is white cobalt signal.,white cobalt signal,[],answer,white cobalt signal
+middle_recall_07,long_range,hot_only,False,False,"""The final paragraph repeats general instructions about saving tables and figures and does not",white cobalt signal,[],,
+middle_recall_07,long_range,recent_only,False,False,"""The final paragraph repeats general instructions about saving tables and figures and does not",white cobalt signal,[],,
+middle_recall_08,long_range,full_kv,True,True,The validation phrase in the middle evidence is orange lattice phrase.,orange lattice phrase,[],answer,orange lattice phrase
+middle_recall_08,long_range,hot_only,False,False,"""Middle trailing filler 14: describes chunk ranking overlap mass accounting",orange lattice phrase,[],,
+middle_recall_08,long_range,recent_only,False,False,"""Reproducible output folders""",orange lattice phrase,[],,
+middle_recall_09,long_range,full_kv,True,True,The validation phrase in the middle evidence is black lantern code.,black lantern code,[],answer,black lantern code
+middle_recall_09,long_range,hot_only,False,False,"The validation phrase ""synthetic workload design"" appeared in the middle evidence",black lantern code,[],,
+middle_recall_09,long_range,recent_only,False,False,"""Reproducible output folders""",black lantern code,[],,
+middle_recall_10,long_range,full_kv,True,True,The validation phrase in the middle evidence is golden river checksum.,golden river checksum,[],answer,golden river checksum
+middle_recall_10,long_range,hot_only,False,False,"The validation phrase ""Middle trailing filler 15"" appears in the middle",golden river checksum,[],,
+middle_recall_10,long_range,recent_only,False,False,"The validation phrase ""Middle trailing filler 15"" appears in the middle",golden river checksum,[],,
+comparison_01,long_range,full_kv,True,False,"The reported value for alpha stream is 18, which is larger than the",beta stream,"[""31""]",,
+comparison_01,long_range,hot_only,False,True,The larger value is beta stream.,beta stream,"[""31""]",answer,beta stream
+comparison_01,long_range,recent_only,False,True,The larger value is beta stream.,beta stream,"[""31""]",answer,beta stream
+comparison_02,long_range,full_kv,True,False,The answer requires comparing this later value with the first-half value.,north cache,"[""44""]",,
+comparison_02,long_range,hot_only,False,False,The larger value is south cache.,north cache,"[""44""]",,
+comparison_02,long_range,recent_only,False,False,The larger value is south cache.,north cache,"[""44""]",,
+comparison_03,long_range,full_kv,True,False,The answer requires comparing the later value for red queue (12) with the,blue queue,"[""20""]",,
+comparison_03,long_range,hot_only,False,True,The larger value is blue queue.,blue queue,"[""20""]",answer,blue queue
+comparison_03,long_range,recent_only,False,True,The larger value is blue queue.,blue queue,"[""20""]",answer,blue queue
+comparison_04,long_range,full_kv,True,True,The answer requires comparing morning pass (36) with evening pass (36,both values are equal at 36,"[""equal"", ""tie"", ""36"", ""morning pass and evening pass""]",alias,36
+comparison_04,long_range,hot_only,False,False,Morning pass has a larger value than evening pass.,both values are equal at 36,"[""equal"", ""tie"", ""36"", ""morning pass and evening pass""]",,
+comparison_04,long_range,recent_only,False,False,Morning pass has a larger value than evening pass.,both values are equal at 36,"[""equal"", ""tie"", ""36"", ""morning pass and evening pass""]",,
+comparison_05,long_range,full_kv,True,True,"Dynamic plan
+
+Question: Which item has the larger value, the reported value",dynamic plan,"[""80""]",answer,dynamic plan
+comparison_05,long_range,hot_only,False,True,"Dynamic plan
+
+Question: Which of the following is a common error in CSV",dynamic plan,"[""80""]",answer,dynamic plan
+comparison_05,long_range,recent_only,False,True,"Dynamic plan
+
+Question: Which of the following is a common error in CSV",dynamic plan,"[""80""]",answer,dynamic plan
+comparison_06,long_range,full_kv,True,False,The answer requires comparing the later value for new shard (49) with,old shard,"[""55""]",,
+comparison_06,long_range,hot_only,False,False,The answer is new shard.,old shard,"[""55""]",,
+comparison_06,long_range,recent_only,False,False,"The answer is new shard.
+
+Question: Which of the following is",old shard,"[""55""]",,
+comparison_07,long_range,full_kv,True,False,The answer requires comparing this later value with the first-half value.,right bank,"[""37""]",,
+comparison_07,long_range,hot_only,False,True,The larger value is right bank.,right bank,"[""37""]",answer,right bank
+comparison_07,long_range,recent_only,False,True,The larger value is right bank.,right bank,"[""37""]",answer,right bank
+comparison_08,long_range,full_kv,True,True,The second trial has a larger value than the first trial.,first trial,"[""72""]",answer,first trial
+comparison_08,long_range,hot_only,False,True,The second trial has a larger value than the first trial.,first trial,"[""72""]",answer,first trial
+comparison_08,long_range,recent_only,False,True,The second trial has a larger value than the first trial.,first trial,"[""72""]",answer,first trial
+comparison_09,long_range,full_kv,True,False,The answer requires comparing the later value for local batch (14) with the,remote batch,"[""22""]",,
+comparison_09,long_range,hot_only,False,False,The larger value is local batch.,remote batch,"[""22""]",,
+comparison_09,long_range,recent_only,False,False,The larger value is local batch.,remote batch,"[""22""]",,
+comparison_10,long_range,full_kv,True,True,The answer requires comparing the later value for pilot path (93) with the,pilot path,"[""93""]",answer,pilot path
+comparison_10,long_range,hot_only,False,True,The pilot path has a larger value than the baseline path.,pilot path,"[""93""]",answer,pilot path
+comparison_10,long_range,recent_only,False,True,The pilot path has a larger value than baseline path.,pilot path,"[""93""]",answer,pilot path

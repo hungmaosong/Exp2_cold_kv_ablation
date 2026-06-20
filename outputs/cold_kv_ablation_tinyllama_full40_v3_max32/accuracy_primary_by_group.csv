@@ -1,0 +1,7 @@
+evaluation_group,setting,n_total,correct,accuracy
+local,full_kv,10,10,1.0
+local,hot_only,10,10,1.0
+local,recent_only,10,10,1.0
+long_range_recall,full_kv,20,20,1.0
+long_range_recall,hot_only,20,0,0.0
+long_range_recall,recent_only,20,0,0.0

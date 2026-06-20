@@ -1,0 +1,4 @@
+setting,accuracy,drop
+full_kv,0.9666666666666667,0.0
+hot_only,0.26666666666666666,0.7
+recent_only,0.3,0.6666666666666667

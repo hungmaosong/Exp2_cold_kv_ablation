@@ -1,0 +1,52 @@
+id,subtype,evaluation_group,setting,prediction,answer,correct,hit_max_new_tokens,answer_in_setting_context
+local_01,local,local,hot_only,The main instruction in the final paragraph of latency memo is to inspect attention,inspect attention mass before interpreting any chart,False,True,True
+local_01,local,local,recent_only,The main instruction in the final paragraph of latency memo is to inspect attention,inspect attention mass before interpreting any chart,False,True,True
+local_07,local,local,hot_only,The main instruction in the final paragraph of quality memo is to treat generated text,treat generated text as debug material rather than a scored answer,False,True,True
+early_recall_01,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the routing ticket as ""Opening",ALPHA-17,False,True,False
+early_recall_01,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the routing ticket as ""the manual",ALPHA-17,False,True,False
+early_recall_02,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the cache ticket as ""Opening",BRAVO-29,False,True,False
+early_recall_02,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the cache ticket as ""early",BRAVO-29,False,True,False
+early_recall_03,early_recall,long_range_recall,hot_only,"The code was recorded in the opening evidence for the profiling ticket as ""er",CIRRUS-41,False,True,False
+early_recall_03,early_recall,long_range_recall,recent_only,"The code was the following:
+
+```
+er 28: adds",CIRRUS-41,False,True,False
+early_recall_04,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the memory ticket as ""er ",DELTA-53,False,True,False
+early_recall_04,early_recall,long_range_recall,recent_only,"The code was ""er 28: records cache behavior with careful wording",DELTA-53,False,True,False
+early_recall_05,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the plot ticket as ""Ear",EMBER-65,False,True,False
+early_recall_05,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the plot ticket as ""Ear",EMBER-65,False,True,False
+early_recall_06,early_recall,long_range_recall,hot_only,The code was stated in the opening evidence for the stability ticket as recall filler,FALCON-77,False,True,False
+early_recall_06,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the stability ticket as ""recall",FALCON-77,False,True,False
+early_recall_07,early_recall,long_range_recall,hot_only,"The code mentioned in the opening evidence for the dataset ticket is:
+
+```",GAMMA-89,False,True,False
+early_recall_07,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the dataset ticket as:
+
+",GAMMA-89,False,True,False
+early_recall_08,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the decode ticket as ""er ",HARBOR-91,False,True,False
+early_recall_08,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the decode ticket as ""er ",HARBOR-91,False,True,False
+early_recall_09,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the chunk ticket as ""Opening",ION-103,False,True,False
+early_recall_09,early_recall,long_range_recall,recent_only,The code was stated in the opening evidence for the chunk ticket.,ION-103,False,False,False
+early_recall_10,early_recall,long_range_recall,hot_only,"The code was stated in the opening evidence for the summary ticket as ""Opening",JUNO-115,False,True,False
+early_recall_10,early_recall,long_range_recall,recent_only,"The code was stated in the opening evidence for the summary ticket as ""early",JUNO-115,False,True,False
+middle_recall_01,middle_recall,long_range_recall,hot_only,"The validation phrase ""synthetic workload design"" appears in the middle evidence",blue quartz index,False,True,False
+middle_recall_01,middle_recall,long_range_recall,recent_only,"The validation phrase ""Reproducible output folders"" appears in the middle evidence of",blue quartz index,False,True,False
+middle_recall_02,middle_recall,long_range_recall,hot_only,"The validation phrase ""middle trailing filler 15"" appears in the middle",silver maple vector,False,True,False
+middle_recall_02,middle_recall,long_range_recall,recent_only,"The validation phrase ""middle trailing filler 15"" appears in the middle",silver maple vector,False,True,False
+middle_recall_03,middle_recall,long_range_recall,hot_only,"The validation phrase ""revisit colder text"" appears in the middle evidence",amber orbit marker,False,True,False
+middle_recall_03,middle_recall,long_range_recall,recent_only,"The validation phrase ""preserves every past position"" appears in the middle evidence of",amber orbit marker,False,True,False
+middle_recall_04,middle_recall,long_range_recall,full_kv,The validation phrase in the middle evidence of the dossier is green atlas,green atlas token,False,True,True
+middle_recall_04,middle_recall,long_range_recall,hot_only,"The validation phrase ""Pilot middle recall output folders"" appears in the middle",green atlas token,False,True,False
+middle_recall_04,middle_recall,long_range_recall,recent_only,"The validation phrase ""Middle trailing filler 15"" appears in the middle",green atlas token,False,True,False
+middle_recall_05,middle_recall,long_range_recall,hot_only,"The validation phrase ""Pilot middle recall"" appears in the middle evidence of",violet harbor key,False,True,False
+middle_recall_05,middle_recall,long_range_recall,recent_only,"The validation phrase ""Pilot observations for debug coverage"" appears in the middle",violet harbor key,False,True,False
+middle_recall_06,middle_recall,long_range_recall,hot_only,"The validation phrase ""Pilot middle recall"" appears in the middle evidence of",crimson delta route,False,True,False
+middle_recall_06,middle_recall,long_range_recall,recent_only,"The validation phrase ""cache behavior"" appears in the middle evidence of the packet.",crimson delta route,False,True,False
+middle_recall_07,middle_recall,long_range_recall,hot_only,"The validation phrase ""Note that decode step statistics are useful only when token regions are",white cobalt signal,False,True,False
+middle_recall_07,middle_recall,long_range_recall,recent_only,"The validation phrase ""Note that decode step statistics are useful only when token regions are",white cobalt signal,False,True,False
+middle_recall_08,middle_recall,long_range_recall,hot_only,"The validation phrase ""Middle trailing filler 15: mentions workspace discipline",orange lattice phrase,False,True,False
+middle_recall_08,middle_recall,long_range_recall,recent_only,"The validation phrase ""Middle trailing filler 15: mentions workspace discipline",orange lattice phrase,False,True,False
+middle_recall_09,middle_recall,long_range_recall,hot_only,"The validation phrase ""synthetic workload design"" appears in the middle evidence",black lantern code,False,True,False
+middle_recall_09,middle_recall,long_range_recall,recent_only,"The validation phrase ""Reproducible output folders"" appears in the middle evidence of",black lantern code,False,True,False
+middle_recall_10,middle_recall,long_range_recall,hot_only,"The validation phrase ""middle trailing filler 15"" appears in the middle",golden river checksum,False,True,False
+middle_recall_10,middle_recall,long_range_recall,recent_only,"The validation phrase ""middle trailing filler 15"" appears in the middle",golden river checksum,False,True,False

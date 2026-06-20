@@ -1,0 +1,5 @@
+type,setting,base_accuracy,accuracy,drop
+local,hot_only,0.0,0.0,0.0
+local,recent_only,0.0,0.0,0.0
+long_range,hot_only,0.5,0.1,0.4
+long_range,recent_only,0.5,0.13333333333333333,0.3666666666666667
