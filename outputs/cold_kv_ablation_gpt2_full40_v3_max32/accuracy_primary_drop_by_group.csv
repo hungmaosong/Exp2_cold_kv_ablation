@@ -1,0 +1,5 @@
+evaluation_group,setting,base_accuracy,accuracy,drop
+local,hot_only,0.2,0.0,0.2
+local,recent_only,0.2,0.0,0.2
+long_range_recall,hot_only,0.5,0.0,0.5
+long_range_recall,recent_only,0.5,0.0,0.5
