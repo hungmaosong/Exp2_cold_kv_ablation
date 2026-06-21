@@ -1,0 +1,4 @@
+setting,n_total,correct,accuracy
+full_kv,30,12,0.4
+hot_only,30,0,0.0
+recent_only,30,0,0.0
